@@ -11,7 +11,7 @@ All content is fake. Expected results are inferred from the MerchantView categor
 | Legal name | Greenfox Trading Ltd |
 | DBA / billing descriptor | Greenfox / GREENFOX |
 | Products / services | Online trading education |
-| Phone | +357 25 555 0141 |
+| Phone | +357 25 555 014 |
 | Email | support@zephyrmarkets.net |
 | Street address / postal code / country | 20 Harbour Road / 3041 / Cyprus |
 | Reported MCC | Leave empty |
