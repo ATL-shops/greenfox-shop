@@ -1,4 +1,4 @@
-# Zephyr Markets (Atlas test merchant, all content fake)
+# Greenfox (Atlas test merchant, all content fake)
 
 Local only, not yet pushed to ATL-shops.
 

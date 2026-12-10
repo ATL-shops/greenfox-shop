@@ -1,4 +1,4 @@
-# Atlas test plan: Zephyr Markets mock merchant
+# Atlas test plan: Greenfox mock merchant
 
 All content is fake. Expected results are inferred from the MerchantView category catalog and the MCC reference page, not verified against a running Atlas. Record the actual result in the last column.
 
@@ -6,10 +6,10 @@ All content is fake. Expected results are inferred from the MerchantView categor
 
 | Field | Value |
 |---|---|
-| Merchant name | Zephyr Markets |
+| Merchant name | Greenfox |
 | Website | (publish first, see README) |
 | Legal name | Zephyr Markets Ltd |
-| DBA / billing descriptor | Zephyr Markets / ZEPHYR MARKETS |
+| DBA / billing descriptor | Greenfox / GREENFOX |
 | Products / services | Online trading education |
 | Phone | +357 25 555 0141 |
 | Email | support@zephyrmarkets.net |
