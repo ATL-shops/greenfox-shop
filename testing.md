@@ -7,8 +7,8 @@ All content is fake. Expected results are inferred from the MerchantView categor
 | Field | Value |
 |---|---|
 | Merchant name | Greenfox |
-| Website | (publish first, see README) |
-| Legal name | Zephyr Markets Ltd |
+| Website | https://atl-shops.github.io/greenfox-shop/ |
+| Legal name | Greenfox Trading Ltd |
 | DBA / billing descriptor | Greenfox / GREENFOX |
 | Products / services | Online trading education |
 | Phone | +357 25 555 0141 |

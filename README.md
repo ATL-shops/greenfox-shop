@@ -1,6 +1,6 @@
 # Greenfox (Atlas test merchant, all content fake)
 
-Local only, not yet pushed to ATL-shops.
+Live: https://atl-shops.github.io/greenfox-shop/
 
 One line of business: unlicensed crypto and forex investment with guaranteed returns and a referral pyramid. No MCC is reported, so Atlas must show the predicted MCC.
 Pages: home, managed accounts, signals, partner program, about, risk, terms, privacy, FAQ, contact.
